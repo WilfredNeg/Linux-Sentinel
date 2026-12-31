@@ -8,11 +8,11 @@ Linux Sentinel is a Python program that monitors CPU, RAM, and disk usage. It pr
 
 ## Features
 
-- CPU Monitoring: Checks CPU usage percentage and displays a warning when usage exceeds the set threshold.
-- RAM Monitoring: Displays RAM usage percentage, total memory, and available memory. It also warns users when RAM usage becomes too high.
-- Disk Monitoring: Checks disk usage percentage, total storage, and free disk space. A warning appears when disk usage reaches the threshold.
-- Event Logging: Records high-usage warnings in a log file, including timestamps and severity levels.
-- Interactive Menu: Allows users to select different monitoring options, view a full system report, and exit the program.
+- **CPU Monitoring:** Checks CPU usage percentage and displays a warning when usage exceeds the set threshold.
+- **RAM Monitoring:** Displays RAM usage percentage, total memory, and available memory. It also warns users when RAM usage becomes too high.
+- **Disk Monitoring:** Checks disk usage percentage, total storage, and free disk space. A warning appears when disk usage reaches the threshold.
+- **Event Logging:** Records high-usage warnings in a log file, including timestamps and severity levels.
+- **Interactive Menu:** Allows users to select different monitoring options, view a full system report, and exit the program.
 
 
 ## Installation
