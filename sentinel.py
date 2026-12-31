@@ -30,7 +30,7 @@ def check_ram():
 
 
 def check_disk():
-    disk = psutil.disk_usage('C:\\')
+    disk = psutil.disk_usage('/')
     print(f'Disk Total: {disk.total / (1024 ** 3):.2f} GiB')
     print(f'Free Disk Space: {disk.free / (1024 ** 3):.2f} GiB')
     print(f'Disk Usage: {disk.percent}%')
